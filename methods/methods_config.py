@@ -20,3 +20,11 @@ MAX_SEQ_LENGTH = 512
 MINILM_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 E5_MODEL = "intfloat/multilingual-e5-base"
 BGE_M3_MODEL = "BAAI/bge-m3"
+
+UNLABELED_PATH = "data/unlabeled_posts.csv"   
+UNLABELED_TEXT_COLUMN = "text"          
+TFIDF_FIT_SIZE = 50000                 
+
+RESULTS_DIR = "results"
+N_FOLDS = 5
+N_THRESHOLDS = 200
