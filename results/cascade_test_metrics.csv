@@ -1,0 +1,8 @@
+,bge_m3 на всіх парах (поріг для потоку),каскад
+macro_f1,0.901,0.892
+near_dup_precision,0.949,0.957
+near_dup_recall,0.813,0.78
+near_dup_f1,0.876,0.86
+dup_precision,0.997,0.998
+dup_recall,1.0,1.0
+dup_f1,0.999,0.999
