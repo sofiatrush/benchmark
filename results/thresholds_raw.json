@@ -1,0 +1,37 @@
+{
+  "thresholds": {
+    "tfidf_word": {
+      "low": 0.1266,
+      "high": 0.9998
+    },
+    "tfidf_char3": {
+      "low": 0.2495,
+      "high": 0.8613
+    },
+    "tfidf_char4": {
+      "low": 0.1224,
+      "high": 0.9019
+    },
+    "tfidf_char5": {
+      "low": 0.1511,
+      "high": 0.9062
+    },
+    "minhash": {
+      "low": 0.0728,
+      "high": 0.8639
+    },
+    "minilm": {
+      "low": 0.5688,
+      "high": 0.9518
+    },
+    "e5_base": {
+      "low": 0.9031,
+      "high": 0.991
+    },
+    "bge_m3": {
+      "low": 0.6609,
+      "high": 0.9725
+    }
+  },
+  "best_method_by_cv": "tfidf_word"
+}
