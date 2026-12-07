@@ -24,3 +24,5 @@ RANDOM_ATTEMPTS_PER_QUOTA = 100
 
 QUOTAS = {"exact": 1700, "cluster": 1500, "lexical": 1500, "random": 1300}
 OUTPUT_DIR = "data_preparation/output"
+LABELED_PAIRS_PATH = "data/labeled_pairs.csv"
+UNLABELED_PATH = "data/unlabeled_posts.csv"

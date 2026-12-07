@@ -35,8 +35,9 @@ def find_channel_footers(records: list[dict]) -> set[tuple[str, str]]:
     return {footer for footer, count in counts.items() if count >= FOOTER_MIN_POSTS}
 
 
-def load_posts() -> list[dict]:
-    records = read_records()
+def load_posts(records: list[dict] | None = None) -> list[dict]:
+    if records is None:
+        records = read_records()
     footers = find_channel_footers(records)
     print("повторюваних footer-рядків:", len(footers))
 
