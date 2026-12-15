@@ -7,3 +7,4 @@ datasketch==2.0.0
 sentence-transformers==6.2.0
 optuna==5.1.0
 ipykernel==7.1.0
+nbconvert==7.18.0
